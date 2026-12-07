@@ -1,0 +1,52 @@
+===== SRR24709156_1_fastqc =====
+PASS	Basic Statistics	SRR24709156_1.fastq.gz
+PASS	Per base sequence quality	SRR24709156_1.fastq.gz
+PASS	Per tile sequence quality	SRR24709156_1.fastq.gz
+PASS	Per sequence quality scores	SRR24709156_1.fastq.gz
+FAIL	Per base sequence content	SRR24709156_1.fastq.gz
+PASS	Per sequence GC content	SRR24709156_1.fastq.gz
+PASS	Per base N content	SRR24709156_1.fastq.gz
+WARN	Sequence Length Distribution	SRR24709156_1.fastq.gz
+FAIL	Sequence Duplication Levels	SRR24709156_1.fastq.gz
+WARN	Overrepresented sequences	SRR24709156_1.fastq.gz
+PASS	Adapter Content	SRR24709156_1.fastq.gz
+
+===== SRR24709156_2_fastqc =====
+PASS	Basic Statistics	SRR24709156_2.fastq.gz
+PASS	Per base sequence quality	SRR24709156_2.fastq.gz
+PASS	Per tile sequence quality	SRR24709156_2.fastq.gz
+PASS	Per sequence quality scores	SRR24709156_2.fastq.gz
+FAIL	Per base sequence content	SRR24709156_2.fastq.gz
+PASS	Per sequence GC content	SRR24709156_2.fastq.gz
+PASS	Per base N content	SRR24709156_2.fastq.gz
+WARN	Sequence Length Distribution	SRR24709156_2.fastq.gz
+FAIL	Sequence Duplication Levels	SRR24709156_2.fastq.gz
+WARN	Overrepresented sequences	SRR24709156_2.fastq.gz
+PASS	Adapter Content	SRR24709156_2.fastq.gz
+
+===== SRR24709157_1_fastqc =====
+PASS	Basic Statistics	SRR24709157_1.fastq.gz
+PASS	Per base sequence quality	SRR24709157_1.fastq.gz
+PASS	Per tile sequence quality	SRR24709157_1.fastq.gz
+PASS	Per sequence quality scores	SRR24709157_1.fastq.gz
+FAIL	Per base sequence content	SRR24709157_1.fastq.gz
+PASS	Per sequence GC content	SRR24709157_1.fastq.gz
+PASS	Per base N content	SRR24709157_1.fastq.gz
+WARN	Sequence Length Distribution	SRR24709157_1.fastq.gz
+FAIL	Sequence Duplication Levels	SRR24709157_1.fastq.gz
+WARN	Overrepresented sequences	SRR24709157_1.fastq.gz
+PASS	Adapter Content	SRR24709157_1.fastq.gz
+
+===== SRR24709157_2_fastqc =====
+PASS	Basic Statistics	SRR24709157_2.fastq.gz
+PASS	Per base sequence quality	SRR24709157_2.fastq.gz
+PASS	Per tile sequence quality	SRR24709157_2.fastq.gz
+PASS	Per sequence quality scores	SRR24709157_2.fastq.gz
+FAIL	Per base sequence content	SRR24709157_2.fastq.gz
+PASS	Per sequence GC content	SRR24709157_2.fastq.gz
+PASS	Per base N content	SRR24709157_2.fastq.gz
+WARN	Sequence Length Distribution	SRR24709157_2.fastq.gz
+FAIL	Sequence Duplication Levels	SRR24709157_2.fastq.gz
+WARN	Overrepresented sequences	SRR24709157_2.fastq.gz
+PASS	Adapter Content	SRR24709157_2.fastq.gz
+
